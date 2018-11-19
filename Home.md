@@ -1,9 +1,7 @@
-A Minecraft mod that allows data packs across saves.
+A Minecraft mod that allows data packs across saves. This is a forge mod and is used by dropping the mod in `mods` folder in the game directory.
 
-To begin, put data (advancements, functions, loot tables) in the order specified by 1.13+ data packs in the `datapacks` directory. The `datapacks` directory should be in the same folder as the `mods` directory.
+To begin creating a data pack, please visit [Creating a Data Pack](../Creating-a-Data-Pack).
 
-Or put a zip with content ordered like 1.13 data packs in the `datapacks` directory. It will load, too, without a `pack.mcmeta`.
+If you want more information from [@liach](https://github.com/liach), please [create an issue](../../issues/new).
 
-**You must include a `pack.mcmeta` file in the folder variant of data pack!**
-
-[CurseForge Link](https://minecraft.curseforge.com/projects/data-packs-helper)
+Please go to [CurseForge Link](https://minecraft.curseforge.com/projects/data-packs-helper) for downloads as this gives the author some slight income from advertisements.
