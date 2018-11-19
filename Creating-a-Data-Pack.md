@@ -25,7 +25,7 @@ Another advantage offered by the data packs helper mod is that you can compress 
 
 \*\* Each advancement, function, or loot table file can be placed directly in their respective folder but ***sub-folders are also allowed***.
 
-Meanwhile, there are a few acceptable alternatives for easier use of prepared data zips for the vanilla world data directory. All of them are created for preexisting zip files intended for decompression into the world data folder, e.g. [Blaze and Cave's](https://www.planetminecraft.com/texture_pack/blazeandcave-s-advancements-pack-1-12/)  advancement pack [for Minecraft 1.12](http://www.mediafire.com/file/3ipu8sc18xaesi5/BlazeandCave%2527s_Advancements_Pack_1.3.1.zip/file).
+Meanwhile, there are a few acceptable alternatives for easier use of prepared data zips for the vanilla world data directory. All of them are created for preexisting zip files intended for decompression into the world data folder, e.g. [Blaze and Cave's](https://www.planetminecraft.com/texture_pack/blazeandcave-s-advancements-pack-1-12/)  advancement pack [for Minecraft 1.12](http://www.mediafire.com/file/3ipu8sc18xaesi5/BlazeandCave%2527s_Advancements_Pack_1.3.1.zip/file), which uses the second structure below.
 
 | 1. |   |   |   |   |
 |---|---|---|---|---|
