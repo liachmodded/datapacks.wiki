@@ -11,43 +11,51 @@ Another advantage offered by the data packs helper mod is that you can compress 
 | "Vanilla style" folder structure |||||
 |---|---|---|---|---|
 | (data pack folder/zip) | | | | |
+| \|- | pack.mcmeta* | | | |
 | \|- | data | | | |
 | | \|- | (namespace/mod id)| | |
 | | | \|- | advancements  | |
-| | | | \|- | (advancement name).json |
+| | | | \|- | (advancement name).json\*\* |
 | | | \|- | functions | |
-| | | | \|- | (function name).json |
+| | | | \|- | (function name).json\*\* |
 | | | \|- | loot_tables | |
-| | | | \|- | (loot table name).json |
+| | | | \|- | (loot table name).json\*\* |
+
+\* The `pack.mcmeta` file is optional if the data pack is a zip file.
+
+\*\* Each advancement, function, or loot table file can be placed directly in their respective folder but ***sub-folders are also allowed***.
 
 Meanwhile, there are a few acceptable alternatives for easier use of prepared data zips for the vanilla world data directory. All of them are created for preexisting zip files intended for decompression into the world data folder, e.g. [Blaze and Cave's](https://www.planetminecraft.com/texture_pack/blazeandcave-s-advancements-pack-1-12/)  advancement pack [for Minecraft 1.12](http://www.mediafire.com/file/3ipu8sc18xaesi5/BlazeandCave%2527s_Advancements_Pack_1.3.1.zip/file).
 
 | 1. |   |   |   |   |
 |---|---|---|---|---|
 | (data pack folder/zip) | | | | |
+| \|- | pack.mcmeta* | | | |
 | \|- | data | | | |
 | | \|- | advancements | | |
 | | | \|- | (namespace/mod id) | |
-| | | | \|- | (advancement name).json |
+| | | | \|- | (advancement name).json\*\* |
 | | \|- | functions | | |
 | | | \|- | (namespace/mod id) | |
-| | | | \|- | (function name).json |
+| | | | \|- | (function name).json\*\* |
 | | \|- | loot_tables | | |
 | | | \|- | (namespace/mod id) | |
-| | | | \|- | (loot table name).json |
+| | | | \|- | (loot table name).json\*\* |
 
 | 2. |   |   |   |   |
 |---|---|---|---|---|
 | (data pack folder/zip) | | | | 
+| \|- | pack.mcmeta* | | |
 | \|- | advancements | | |
 | | \|- | (namespace/mod id) | |
-| | | \|- | (advancement name).json |
+| | | \|- | (advancement name).json\*\* |
 | \|- | functions | | |
 | | \|- | (namespace/mod id) | |
-| | | \|- | (function name).json |
+| | | \|- | (function name).json\*\* |
 | \|- | loot_tables | | |
 | | \|- | (namespace/mod id) | |
-| | | \|- | (loot table name).json |
+| | | \|- | (loot table name).json\*\* |
 
+\* The `pack.mcmeta` file is optional if the data pack is a zip file.
 
-Note: Each advancement, function, or loot table file can be placed directly in their respective folder but ***sub-folders are also allowed***.
+\*\* Each advancement, function, or loot table file can be placed directly in their respective folder but ***sub-folders are also allowed***.
